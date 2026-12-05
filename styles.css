@@ -367,7 +367,7 @@ input {
 }
 
 .section-title-cell {
-  padding: 7px 14px !important;
+  padding: 0 !important;
   font-size: 1rem;
   font-weight: 900;
   color: var(--purple-deep);
@@ -376,6 +376,12 @@ input {
   right: 0;
   z-index: 2;
   background: #e4dce9;
+}
+
+.section-title-inner {
+  width: 100%;
+  padding: 7px 14px;
+  text-align: right;
 }
 
 .section-spacer-cell {
@@ -885,6 +891,12 @@ input {
   .player-name-label {
     padding: 8px 10px;
     font-size: 0.92rem;
+  }
+
+  .section-title-inner {
+    padding: 6px 8px;
+    font-size: 0.84rem;
+    line-height: 1.25;
   }
 
   .player-th {
