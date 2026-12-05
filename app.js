@@ -262,7 +262,10 @@
 
       const titleTd = document.createElement("td");
       titleTd.className = "section-title-cell label-col";
-      titleTd.textContent = section.title;
+      const titleInner = document.createElement("div");
+      titleInner.className = "section-title-inner";
+      titleInner.textContent = section.title;
+      titleTd.appendChild(titleInner);
       sectionTr.appendChild(titleTd);
 
       state.players.forEach(() => {
