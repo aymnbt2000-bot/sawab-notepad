@@ -479,6 +479,10 @@
     }
   });
 
+  document.addEventListener("gesturestart", (e) => {
+    e.preventDefault();
+  });
+
   renderModeBar();
   renderTableHead();
   renderTableBody();
